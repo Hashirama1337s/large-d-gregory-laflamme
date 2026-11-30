@@ -11,38 +11,42 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-Many black-hole questions are hard to solve exactly in our four dimensions. They become simple when the number of
-dimensions is very large. The price is that every answer comes as an endless list of corrections, one per power of 1/D.
+**The big question.** A **black string** is a black hole stretched along an extra dimension. If it is long enough, it
+is unstable and starts to break up. At exactly what length does the trouble start? That one number is the
+**Gregory-Laflamme threshold**.
 
-A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to
-break up.
+**The picture.** A thin stream of water from a tap, which beads into drops once it is long enough. **Where the picture
+breaks.** There is no water and no surface tension here, only the geometry of space and time, and we compute only the
+point where the trouble *starts*, not what happens after.
 
-![Picture icon](brand/icon-picture.svg) **The idea in one picture.** A thin stream of water from a tap, which beads into drops once it is
-long enough. **Where the picture breaks.** There is no water and no surface tension here, only the geometry of space and time,
-and we compute only the point where the trouble *starts*, not what happens after.
+**The surprise.** The threshold has no formula in a few dimensions but becomes simple when the number of dimensions D
+is huge. The
+price is an endless list of corrections, one per power of 1/D, built from the zeta values (for example zeta(3) = 1 +
+1/8 + 1/27 + ...). The list grows so fast that adding terms eventually makes things worse: strong numerical evidence
+says it never settles, as Emparan, Suzuki and Tanabe had estimated. Yet a known dictionary (the AdS/Ricci-flat map of
+Caldarelli, Camps, Goutéraux and Skenderis: swap n for -d, where D = n + 4) turns the same list into a statement
+about a hot plasma studied with holography, and there, summed as a fraction, it works.
 
-That starting point is one number, the **Gregory-Laflamme threshold**. Five terms of its list were published in 2015 and
-2018. We now have thirteen in all, derived by exact algebra and checked against numbers computed separately. The terms are
-built from famous constants, the zeta values (for example zeta(3) = 1 + 1/8 + 1/27 + 1/64 + ...), including rarer
-"multiple" zeta values such as zeta(5,3) and zeta(3,5,3).
+**What was missing.** Five terms were published by Emparan, Suzuki and Tanabe (2015) and Emparan, Luna, Martínez,
+Suzuki and Tanabe (2018), who invited the next. As far as our dated search found (arXiv to 31 October 2026, Zenodo to 23
+October), nobody had gone further.
 
-The surprise came next. The list grows so fast that adding terms eventually makes things worse: there is strong numerical
-evidence that it never converges. But a standard change of variables turns the same list into a statement about a hot
-plasma of the kind studied with holography (a way of modelling a hot plasma with a black hole in one extra dimension).
-Summed with a standard rational method, the 13 exact terms plus 38 computed numerically (51 in all) predicted that
-plasma's screening mass (how strongly it damps a still disturbance) to about 9 digits at d = 3.25 and about 15 digits at
-d = 6.5, two dimensions it had not been tuned on. The same method does not work in the other direction, for the black
-string itself in low dimensions.
+**Where we are.** Thirteen terms, by exact algebra checked against separate numerics; rarer "multiple" zeta values such
+as zeta(5,3) appear. With 38 numerical terms more, summed as a Padé fraction, the list predicted the plasma's screening
+mass (how strongly it damps a still disturbance) to about 9 digits at d = 3.25 and 15 at d = 6.5, test dimensions it
+was never tuned on (a non-integer d is a mathematical test point, not a real space), against blind 40-digit answers. It does not work back on the black string at low dimension. No
+error bounds; checked by our own AI-assisted referee seat (the derivation through order 10), not peer reviewed; full
+limits below.
 
 ![Sealed predictions of the plasma's screening mass against blind 40-digit answers: every error sits far below its pass line, from about 1e-7 at d = 2.25 to about 1e-23 at d = 13.3](figures/blind-test.svg)
 
 *Each mark is one sealed prediction of the plasma's screening mass, scored against a value computed separately to 40 digits by a seat that could not see the prediction. Height is the relative error (log scale: each step down is a factor 100 smaller). The grey dash above each mark is the pass line set before the answer existed. Filled marks are fresh dimensions the method had never been tuned on; hollow marks are not fresh: data at or near that dimension already existed (unseen by the predictor; d = 2.5 was partly touched). At the fresh point d = 3.25 the error is 5.8e-10 (about 9 digits right); at d = 6.5 it is 1.2e-15 (about 15 digits). Squares: the first test, which also used a fitted pole law; circles: the later test with a plain Padé fraction only.*
 
-Why "d = 3.25"? The formulas can be evaluated at any d, whole or not. A non-integer d is a mathematical test point, not a
-real space, and that makes it a fair exam: nothing had been tuned there.
+**Why it matters.** A list that runs away when added term by term still carried 15 correct digits about a different
+system, once summed the right way. Why the plasma side misses so little (below 3 × 10⁻¹² at d = 4.5) is open (Open doors).
 
-Every scored prediction was written down and hashed before a separate, blind seat computed the answer, except where the
-scorecards flag otherwise. Failures are listed as failures.
+**If you want to build on this.** Compute the screening mass at your own d with the ten-line `m2(d)` recipe in
+"Reproduce and reuse" (mpmath only); it is tested for 2.25 ≤ d ≤ 13.3.
 
 ## At a glance
 

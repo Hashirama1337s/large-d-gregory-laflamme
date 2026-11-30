@@ -17,7 +17,7 @@ dimensions is very large. The price is that every answer comes as an endless lis
 A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to
 break up.
 
-![](brand/icon-picture.svg) **The idea in one picture.** A thin stream of water from a tap, which beads into drops once it is
+![Picture icon](brand/icon-picture.svg) **The idea in one picture.** A thin stream of water from a tap, which beads into drops once it is
 long enough. **Where the picture breaks.** There is no water and no surface tension here, only the geometry of space and time,
 and we compute only the point where the trouble *starts*, not what happens after.
 
@@ -251,7 +251,7 @@ What this work leaves open, and what we noticed along the way but did not follow
 Moki & Julio (2026). The Gregory-Laflamme threshold to order 1/n^12 and its resummation to AdS screening masses. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.23940227
 ```
 
-The DOI always resolves to the newest archived version. Version 1.0 is 10.5281/zenodo.23940228. Machine-readable: [CITATION.cff](CITATION.cff).
+The DOI always resolves to the newest archived version. Version 1.0.1 is 10.5281/zenodo.24318295; version 1.0 is 10.5281/zenodo.23940228. Machine-readable: [CITATION.cff](CITATION.cff).
 Text and data: CC BY 4.0 (`LICENSE`). Code in `code/`: MIT (`LICENSE-CODE`).
 
 v1.0.1: adds Open doors and figures; no change to the certified results.

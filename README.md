@@ -262,6 +262,7 @@ v1.0.1: adds Open doors and figures; no change to the certified results.
 
 ## Related projects
 
+- [kerr-proca-twin-tunnel](https://github.com/Hashirama1337s/kerr-proca-twin-tunnel): a dark-photon cloud on a spinning black hole leaks through two tunnels whose actions differ by the Hawking temperature factor (high precision, not certified)
 - [certified-page-time](https://github.com/Hashirama1337s/certified-page-time): certified Page evaporation constants (entropy ratio and Page time) of a Schwarzschild black hole emitting photons and gravitons
 - [airy-edge-hydrodynamics](https://github.com/Hashirama1337s/airy-edge-hydrodynamics): where the fluid series of a holographic plasma stops working, followed to large dimension
 - [certified-chen-lebrun-weber](https://github.com/Hashirama1337s/certified-chen-lebrun-weber): a certified computed approximation of the Chen-LeBrun-Weber Einstein metric

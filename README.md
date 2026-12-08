@@ -11,42 +11,55 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
-**The big question.** A **black string** is a black hole stretched along an extra dimension. If it is long enough, it
-is unstable and starts to break up. At exactly what length does the trouble start? That one number is the
+**The question.** A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is
+unstable and starts to break up. At exactly what length does the trouble start? That one number is the
 **Gregory-Laflamme threshold**.
 
-**The picture.** A thin stream of water from a tap, which beads into drops once it is long enough. **Where the picture
-breaks.** There is no water and no surface tension here, only the geometry of space and time, and we compute only the
-point where the trouble *starts*, not what happens after.
+**The analogy.** A thin stream of water from a tap beads into drops once it is long enough, and there is a definite
+length at which the beading starts. The black string does the same thing, and the threshold is that starting length
+(written as a wavelength). Where the picture breaks: there is no water and no surface tension here, only the geometry
+of space and time, and we compute only the point where the trouble *starts*, not what happens after.
 
 **The surprise.** The threshold has no formula in a few dimensions but becomes simple when the number of dimensions D
-is huge. The
-price is an endless list of corrections, one per power of 1/D, built from the zeta values (for example zeta(3) = 1 +
-1/8 + 1/27 + ...). The list grows so fast that adding terms eventually makes things worse: strong numerical evidence
-says it never settles, as Emparan, Suzuki and Tanabe had estimated. Yet a known dictionary (the AdS/Ricci-flat map of
-Caldarelli, Camps, Goutéraux and Skenderis: swap n for -d, where D = n + 4) turns the same list into a statement
-about a hot plasma studied with holography, and there, summed as a fraction, it works.
+is huge. The price is an endless list of corrections, one per power of 1/D, built from the zeta values (for example
+zeta(3) = 1 + 1/8 + 1/27 + ...). The list grows so fast that adding terms eventually makes things worse: strong
+numerical evidence says it never settles, as Emparan, Suzuki and Tanabe had estimated. Yet a known dictionary (the
+AdS/Ricci-flat map of Caldarelli, Camps, Goutéraux and Skenderis: swap n for -d, where D = n + 4) turns the same list
+into a statement about a hot plasma studied with holography (a black hole in a curved space-time used as a model of the
+plasma), and there, summed as a fraction, it works.
 
-**What was missing.** Five terms were published by Emparan, Suzuki and Tanabe (2015) and Emparan, Luna, Martínez,
+**What nobody knew.** Five terms were published by Emparan, Suzuki and Tanabe (2015) and Emparan, Luna, Martínez,
 Suzuki and Tanabe (2018), who invited the next. As far as our dated search found (arXiv to 31 October 2026, Zenodo to 23
 October), nobody had gone further.
 
 **Where we are.** Thirteen terms, by exact algebra checked against separate numerics; rarer "multiple" zeta values such
-as zeta(5,3) appear. With 38 numerical terms more, summed as a Padé fraction, the list predicted the plasma's screening
-mass (how strongly it damps a still disturbance) to about 9 digits at d = 3.25 and 15 at d = 6.5, test dimensions it
-was never tuned on (a non-integer d is a mathematical test point, not a real space), against blind 40-digit answers. It does not work back on the black string at low dimension. No
-error bounds; checked by our own AI-assisted referee seat (the derivation through order 10), not peer reviewed; full
-limits below.
+as zeta(5,3) appear. Before each test the prediction and its pass line were sealed (hashed), and the answers came from a
+separate seat that could not see them. With 38 numerical terms more, summed as a Padé fraction (a ratio of two
+polynomials), the list predicted the plasma's screening mass (how strongly it damps a still disturbance) to about 9
+digits at d = 3.25 and 15 at d = 6.5, test dimensions it was never tuned on (a non-integer d is a mathematical test
+point, not a real space), against blind 40-digit answers. The misses stay on the record: it does not work back on the
+black string at low dimension; sealed tests FAILED for re-summing back to the black string at n = 1 and n = 2 to the
+sealed accuracy (NP P3; R1 P3, P4) and for a proposed bridge through negative dimensions (SB P1-P3); one null check
+(NP N1) could not be evaluated; an order-8 check (K8 P3-P5) and the pattern checks at orders 23 to 30 (R2) were VOID. No error bounds; checked by a separately briefed
+referee seat of the same lab (the derivation through order 10), not peer reviewed; full limits below.
+
+**Why it matters.** A list that runs away when added term by term still carried 15 correct digits about a different
+system, once summed the right way. Why the plasma side misses so little (below 3 × 10⁻¹² at d = 4.5) is open (Open
+doors).
+
+**Magic-trick line.** The black string in D = 6 is off by about 228,000 % if you add all 13 exact terms one by one, yet
+the same list, with 38 numerical terms added, read through the mirror (n becomes -d) and summed as one fraction, got a
+plasma's screening mass right to about 15 digits at a dimension it had never been tuned on.
+
+**Ceiling line.** No error bounds and no proof that the summing converges; the plasma answers are tested only for
+2.25 ≤ d ≤ 13.3, and no resummation reached the five-dimensional black string to the sealed accuracy.
+
+If you want to build on this, compute the screening mass at your own d with the ten-line `m2(d)` recipe in "Reproduce
+and reuse" (mpmath only), and compare `m2(4)` with the published 5.457.
 
 ![Sealed predictions of the plasma's screening mass against blind 40-digit answers: every error sits far below its pass line, from about 1e-7 at d = 2.25 to about 1e-23 at d = 13.3](figures/blind-test.svg)
 
 *Each mark is one sealed prediction of the plasma's screening mass, scored against a value computed separately to 40 digits by a seat that could not see the prediction. Height is the relative error (log scale: each step down is a factor 100 smaller). The grey dash above each mark is the pass line set before the answer existed. Filled marks are fresh dimensions the method had never been tuned on; hollow marks are not fresh: data at or near that dimension already existed (unseen by the predictor; d = 2.5 was partly touched). At the fresh point d = 3.25 the error is 5.8e-10 (about 9 digits right); at d = 6.5 it is 1.2e-15 (about 15 digits). Squares: the first test, which also used a fitted pole law; circles: the later test with a plain Padé fraction only.*
-
-**Why it matters.** A list that runs away when added term by term still carried 15 correct digits about a different
-system, once summed the right way. Why the plasma side misses so little (below 3 × 10⁻¹² at d = 4.5) is open (Open doors).
-
-**If you want to build on this.** Compute the screening mass at your own d with the ten-line `m2(d)` recipe in
-"Reproduce and reuse" (mpmath only); it is tested for 2.25 ≤ d ≤ 13.3.
 
 ## At a glance
 

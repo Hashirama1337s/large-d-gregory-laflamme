@@ -162,7 +162,7 @@ the sealed windows around 1/2 and pi/2 (P2 HOLDS; harness hashed after the resul
 (residuals up to 20%). These two items are the only independent evidence for the law. No null extrapolation (for example a
 generic smooth fit on j <= 40) was sealed beside P1, so the 0.3% is not compared against what a lawless fit would do.
 
-Derived strength (BAR-R1). A resurgence seat derived K = sqrt(e)/(2 pi) = 0.2624038 from the far-zone Bessel connection
+Derived strength (BAR-R1). A resurgence seat derived K = sqrt(e)/(2 pi) = 0.2624021 (corrected 2026-12-23; earlier copies printed 0.2624038) from the far-zone Bessel connection
 coefficient Gamma(1 - n/2)/Gamma(1 + n/2), a Wronskian equal to 1, and a near-zone norm 2/e, with a = 1/2 and s = -1 + i pi/2
 (P1, P2 HOLD). The perturbative function has simple poles at even n = 2N with residues R_N = (-1)^N K (2N) (e^2/2N)^N c(2N), and
 g_{j+1} = sum_N R_N (2N)^j. Two cautions: the seat opened the sealed file (which shows the target window for K) before deriving
@@ -454,7 +454,7 @@ derived strength K and the measured correction function c(m).
 | BAR-NP P1, P2 | g41..g50 within 3% (5% at j = 44, 48); exponents | HOLD | within 0.3%; a = 0.5019, Im s = 1.5716; no sealed null extrapolation |
 | BAR-NP P3 | law-subtracted Borel: lambda(1) < 0.5%, lambda(2) < 1e-4 | FAILED | 1.2-8.3%; 3.1e-4-1.9e-3 |
 | BAR-NP N1 | no-phase null | NOT EVALUABLE | pole on the integration ray |
-| BAR-R1 P1, P2 | derived K in [0.2615, 0.2635]; a, s | HOLD | 0.2624038 (target window visible to the seat) |
+| BAR-R1 P1, P2 | derived K in [0.2615, 0.2635]; a, s | HOLD | 0.2624021 (corrected 2026-12-23: the recorded output reads 0.2624038, a decimal slip; the verdict is unaffected; target window visible to the seat) |
 | BAR-R1 P3, P4 | lambda(1) to 1e-7; lambda(2) to 1e-8 | FAILED | 7.7e-6; 1.75e-7 (error bars covering the true values) |
 
 Disclosures. The BAR-K5 scorer was written after seat B's result (thresholds match the sealed text); seat B's blindness cannot

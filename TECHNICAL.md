@@ -63,7 +63,7 @@ relative unless stated.
 | BAR-NP P1, P2 | g41..g50 within 3% (5% at j = 44, 48); exponents | HOLD | within 0.3%; a = 0.5019, Im s = 1.5716; no sealed null extrapolation |
 | BAR-NP P3 | law-subtracted Borel: lambda(1) < 0.5%, lambda(2) < 1e-4 | FAILED | 1.2-8.3%; 3.1e-4-1.9e-3 |
 | BAR-NP N1 | no-phase null | NOT EVALUABLE | pole on the integration ray |
-| BAR-R1 P1, P2 | derived K in [0.2615, 0.2635]; a, s | HOLD | 0.2624038 (target window visible to the seat) |
+| BAR-R1 P1, P2 | derived K in [0.2615, 0.2635]; a, s | HOLD | 0.2624021 (corrected 2026-12-23: the recorded output reads 0.2624038, a decimal slip; the verdict is unaffected; target window visible to the seat) |
 | BAR-R1 P3, P4 | lambda(1) to 1e-7; lambda(2) to 1e-8 | FAILED | 7.7e-6; 1.75e-7 (error bars covering the true values) |
 
 ### The resummation to AdS screening masses

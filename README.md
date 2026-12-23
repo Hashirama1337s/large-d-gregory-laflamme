@@ -2,6 +2,8 @@
 
 **The exact large-dimension recipe for when a black string starts to break apart, pushed from five terms to thirteen; with 38 numerical terms and a standard resummation it predicted a hot plasma's screening mass to 9 and 15 digits at two untuned dimensions.**
 
+![When a black string breaks: In many dimensions, when does a black string start to break apart? 13 exact terms, where five were known.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.23940227](brand/doi.svg)](https://doi.org/10.5281/zenodo.23940227) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0.1

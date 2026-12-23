@@ -218,7 +218,7 @@ The F1 predictor used an older coefficient file (g38 good to about 10 digits, g4
 internal referee's recomputation with the accurate coefficients shows the error falling with Pade order, not monotonically (a
 bump at M = 22), with no floor at the available accuracy (Appendix C; a referee recompute, not a sealed test). Two
 consequences, both from that referee: the pole law (K, c(m)) is not needed, since plain diagonal Pade is within a factor of about 1-40 of
-the same accuracy; and the bare series is no competitor (optimal truncation gives 1.4e-3 at d = 4). On the flat side (n = +3,
+the same accuracy; and the bare series falls well short of it (optimal truncation gives 1.4e-3 at d = 4). On the flat side (n = +3,
 +5) the same pipeline misses the true thresholds by 62% and 99%.
 
 ### 5.3 Plain Pade at new off-grid points (BAR-F2)
@@ -478,7 +478,7 @@ tolerance (1e-53 on 57-digit data), not by the pi^6 basis as first stated.
 | BAR-SB P1, P2, P3 | residue signs, sizes; bridge gaps | FAILED | d = -12 no pole; -16 off 10%; gap 16.4 off 21% |
 | BAR-SB P4 | no poles at d = -21, -25 | HOLDS | < 3e-27 |
 | BAR-F2 P1-P4 | four new d within 3 x bar | HOLD | 2.2e-7 .. 2.6e-23 (fresh: 3.25, 6.5); margins 20x, 11x, 104x, 170x; refereed internally |
-| BAR-F2 P5 | [25/25] beats [23/23] at every d | HOLDS | all four d; [23/23] is a local bump (worse than [20/20], [22/22]) |
+| BAR-F2 P5 | [25/25] closer than [23/23] at every d | HOLDS | all four d; [23/23] is a local bump (worse than [20/20], [22/22]) |
 
 Disclosures. BAR-F1 stated that no AdS value existed at its d; this was false for d = 7, 8, 10 (and partly 2.5), although the
 predictor read none of them. The strength K used by F1 was derived with the target window visible, and c(m) was measured.

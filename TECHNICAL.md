@@ -78,7 +78,7 @@ relative unless stated.
 | BAR-SB P1, P2, P3 | residue signs, sizes; bridge gaps | FAILED | d = -12 no pole; -16 off 10%; gap 16.4 off 21% |
 | BAR-SB P4 | no poles at d = -21, -25 | HOLDS | < 3e-27 |
 | BAR-F2 P1-P4 | four new d within 3 x bar | HOLD | 2.2e-7 .. 2.6e-23 (fresh: 3.25, 6.5); margins 20x, 11x, 104x, 170x; refereed internally |
-| BAR-F2 P5 | [25/25] beats [23/23] at every d | HOLDS | all four d; [23/23] is a local bump (worse than [20/20], [22/22]) |
+| BAR-F2 P5 | [25/25] closer than [23/23] at every d | HOLDS | all four d; [23/23] is a local bump (worse than [20/20], [22/22]) |
 
 The disclosures behind each row (scorers or harnesses written after data, a seal-hash file written after the result, seal
 files edited after sealing, a brief that supplied a leading form, a seat that saw its target window) are in Appendix B of the

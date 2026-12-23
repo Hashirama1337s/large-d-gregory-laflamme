@@ -13,6 +13,25 @@ Moki & Julio · 2026 · version 1.0.1
 
 ## In plain words
 
+**The question.** A black string is a black hole stretched along an extra dimension. If it is long enough, it is unstable and starts to break up. At exactly what length does the trouble start?
+
+**The analogy.** A thin stream of water from a tap beads into drops once it is long enough. There is a definite length where the beading begins. The black string does the same, and we want that length.
+
+**The surprise.** The answer has no known formula in a few dimensions, but it becomes simple when the number of dimensions is huge. The price is an endless list of corrections that grows out of control. Yet a known dictionary turns the same list into a statement about a hot plasma, and there, summed the right way, it works.
+
+**What nobody knew.** Five terms were published by Emparan, Suzuki, Tanabe and co-authors, who invited the next. As far as our dated search found, nobody had gone further.
+
+**Where we are.** We have thirteen exact terms. With 38 numerical terms more, the list predicted how strongly the plasma damps a disturbance, to about 9 and 15 digits, at two test dimensions it was never tuned on. It does not work back on the string in low dimensions, and those failed tests stay on the page. Not yet reviewed by a human expert.
+
+**Why it matters.** A list that runs away when you add it up still carried 15 correct digits about a different system.
+
+**Magic-trick line.** Add the 13 exact terms one by one in six dimensions, and you are off by about 228,000 percent. Read the longer list in the mirror, summed as a fraction, and at one test point it is right to about 15 digits.
+
+**Ceiling line.** There are no error bounds, and no proof that the summing always works.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
 **The question.** A **black string** is a black hole stretched along an extra dimension. If it is long enough, it is
 unstable and starts to break up. At exactly what length does the trouble start? That one number is the
 **Gregory-Laflamme threshold**.
@@ -55,6 +74,8 @@ plasma's screening mass right to about 15 digits at a dimension it had never bee
 
 **Ceiling line.** No error bounds and no proof that the summing converges; the plasma answers are tested only for
 2.25 ≤ d ≤ 13.3, and no resummation reached the five-dimensional black string to the sealed accuracy.
+
+</details>
 
 If you want to build on this, compute the screening mass at your own d with the ten-line `m2(d)` recipe in "Reproduce
 and reuse" (mpmath only), and compare `m2(4)` with the published 5.457.
